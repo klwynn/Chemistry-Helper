@@ -1,4 +1,3 @@
-
 from drafter import *
 from dataclasses import dataclass
 from itertools import product
@@ -1114,4 +1113,3 @@ assert_equal(test_state.question_number, 0)
 # START WEBSITE
 
 start_server(State("home", 0, 0, "", make_questions()))
-
